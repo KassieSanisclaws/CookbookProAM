@@ -8,10 +8,16 @@
 import SwiftUI
 
 @main
-struct CookbookProAMApp: App {
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
+struct CookbookProAM: App {
+    init() {
+        FirebaseManager.shared
     }
+
+  var body: some Scene {
+    WindowGroup {
+      NavigationView {
+        SplashScreen()
+      }
+    }
+  }
 }
